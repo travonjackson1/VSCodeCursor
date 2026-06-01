@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Contact__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>The contact person at the customer site who was visited during this service call.</description>
+    <inlineHelpText>Select the primary contact person for this site visit. This helps track which customer representatives were present during service.</inlineHelpText>
+    <label>Customer Contact</label>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>Route Service Logs</relationshipLabel>
+    <relationshipName>Route_Service_Logs</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

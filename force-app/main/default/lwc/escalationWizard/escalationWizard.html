@@ -1,0 +1,152 @@
+<template>
+    <div class="esc-wizard">
+        <!-- Header -->
+        <div class="esc-header">
+            <div class="esc-header__icon">
+                <lightning-icon icon-name="standard:case" size="small" variant="inverse"></lightning-icon>
+            </div>
+            <div class="esc-header__text">
+                <h1 class="esc-header__title">{headerTitle}</h1>
+                <template if:false={isConfirmation}>
+                    <p class="esc-header__subtitle">{stepLabel}</p>
+                </template>
+            </div>
+        </div>
+
+        <div class="esc-body">
+            <!-- Loading -->
+            <template if:true={isLoading}>
+                <div class="esc-loading">
+                    <lightning-spinner alternative-text="Submitting" size="medium"></lightning-spinner>
+                </div>
+            </template>
+
+            <!-- Progress indicator (hidden on confirmation) -->
+            <template if:false={isConfirmation}>
+                <lightning-progress-indicator
+                    current-step={currentStep}
+                    type="path"
+                    variant="base"
+                    class="esc-progress">
+                    <lightning-progress-step label="Issue Details" value="1"></lightning-progress-step>
+                    <lightning-progress-step label="Urgency" value="2"></lightning-progress-step>
+                </lightning-progress-indicator>
+            </template>
+
+            <!-- Step 1: Issue Details -->
+            <template if:true={isStepOne}>
+                <div class="esc-step slds-var-p-around_medium">
+                    <lightning-record-picker
+                        label="Contact"
+                        placeholder="Search Contacts..."
+                        object-api-name="Contact"
+                        value={contactId}
+                        onchange={handleContactChange}
+                        required
+                        class="esc-field">
+                    </lightning-record-picker>
+
+                    <lightning-input
+                        label="Issue Summary"
+                        value={issueSummary}
+                        onchange={handleIssueSummaryChange}
+                        required
+                        max-length="255"
+                        placeholder="Brief summary of the issue"
+                        class="esc-field">
+                    </lightning-input>
+
+                    <lightning-textarea
+                        label="Issue Description"
+                        value={issueDescription}
+                        onchange={handleIssueDescriptionChange}
+                        placeholder="Provide detailed information about the issue"
+                        class="esc-field">
+                    </lightning-textarea>
+                </div>
+            </template>
+
+            <!-- Step 2: Urgency -->
+            <template if:true={isStepTwo}>
+                <div class="esc-step slds-var-p-around_medium">
+                    <lightning-radio-group
+                        name="urgencyLevel"
+                        label="Urgency Level"
+                        options={urgencyOptions}
+                        value={urgencyLevel}
+                        onchange={handleUrgencyChange}
+                        type="radio"
+                        required
+                        class="esc-field">
+                    </lightning-radio-group>
+
+                    <template if:true={isCritical}>
+                        <div class="esc-critical-banner">
+                            <lightning-icon icon-name="utility:warning" size="small" variant="inverse"></lightning-icon>
+                            <div class="esc-critical-banner__text">
+                                <strong>Critical Escalation</strong>
+                                <span>This record will be flagged and a review task will be created for your manager.</span>
+                            </div>
+                        </div>
+                    </template>
+                </div>
+            </template>
+
+            <!-- Step 3: Confirmation -->
+            <template if:true={isConfirmation}>
+                <div class="esc-confirm slds-var-p-around_large">
+                    <div class="esc-confirm__badge">
+                        <lightning-icon icon-name="action:approval" size="large" variant="inverse"></lightning-icon>
+                    </div>
+                    <h2 class="esc-confirm__title">{confirmationTitle}</h2>
+
+                    <template if:true={resultIsCritical}>
+                        <span class="esc-pill esc-pill_critical">
+                            <lightning-icon icon-name="utility:priority" size="xx-small" variant="inverse"></lightning-icon>
+                            Critical &mdash; Flagged
+                        </span>
+                    </template>
+                    <template if:false={resultIsCritical}>
+                        <span class="esc-pill esc-pill_normal">Submitted</span>
+                    </template>
+
+                    <template if:true={showManagerTask}>
+                        <div class="esc-task-card">
+                            <lightning-icon icon-name="standard:task" size="small"></lightning-icon>
+                            <div class="esc-task-card__text">
+                                <strong>Manager review task created</strong>
+                                <span>{managerMessage}</span>
+                            </div>
+                        </div>
+                    </template>
+
+                    <lightning-button
+                        variant="brand"
+                        label="Create Another"
+                        onclick={handleCreateAnother}
+                        class="esc-confirm__btn">
+                    </lightning-button>
+                </div>
+            </template>
+        </div>
+
+        <!-- Footer navigation (hidden on confirmation) -->
+        <template if:false={isConfirmation}>
+            <div class="esc-footer">
+                <lightning-button
+                    label="Back"
+                    onclick={handleBack}
+                    disabled={isBackDisabled}
+                    class="esc-footer__back">
+                </lightning-button>
+                <lightning-button
+                    variant="brand"
+                    label={nextButtonLabel}
+                    onclick={handleNext}
+                    disabled={isLoading}
+                    class="esc-footer__next">
+                </lightning-button>
+            </div>
+        </template>
+    </div>
+</template>

@@ -1,0 +1,74 @@
+<template>
+    <lightning-card title="Completed Service Visits" icon-name="standard:service_report">
+        <template if:true={isLoading}>
+            <div class="slds-text-align_center slds-p-around_medium">
+                <lightning-spinner alternative-text="Loading" size="small"></lightning-spinner>
+            </div>
+        </template>
+
+        <template if:false={isLoading}>
+            <template if:true={hasVisits}>
+                <div class="slds-p-around_small">
+                    <template for:each={visits} for:item="visit">
+                        <lightning-card key={visit.id} class="slds-m-bottom_small">
+                            <div class="slds-p-around_small">
+                                <div class="slds-grid slds-wrap">
+                                    <div class="slds-col slds-size_1-of-1 slds-m-bottom_x-small">
+                                        <div class="slds-text-heading_small slds-text-color_default">
+                                            <lightning-icon 
+                                                icon-name="standard:date_time" 
+                                                size="x-small" 
+                                                class="slds-m-right_x-small">
+                                            </lightning-icon>
+                                            {visit.visitDate}
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="slds-col slds-size_1-of-1 slds-m-bottom_small">
+                                        <lightning-badge label={visit.status} class="status-badge"></lightning-badge>
+                                    </div>
+                                    
+                                    <div class="slds-col slds-size_1-of-1">
+                                        <div class="slds-text-title slds-m-bottom_xx-small">
+                                            <strong>Technician Notes:</strong>
+                                        </div>
+                                        <div class="slds-text-body_regular notes-text">
+                                            {visit.notes}
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </lightning-card>
+                    </template>
+                </div>
+            </template>
+
+            <template if:false={hasVisits}>
+                <div class="slds-text-align_center slds-p-around_medium">
+                    <lightning-icon 
+                        icon-name="utility:info" 
+                        size="small" 
+                        class="slds-m-bottom_small">
+                    </lightning-icon>
+                    <p class="slds-text-body_regular slds-text-color_weak">
+                        {noVisitsMessage}
+                    </p>
+                </div>
+            </template>
+
+            <template if:true={error}>
+                <div class="slds-text-align_center slds-p-around_medium">
+                    <lightning-icon 
+                        icon-name="utility:error" 
+                        variant="error" 
+                        size="small" 
+                        class="slds-m-bottom_small">
+                    </lightning-icon>
+                    <p class="slds-text-color_error">
+                        Error loading service visits. Please try again.
+                    </p>
+                </div>
+            </template>
+        </template>
+    </lightning-card>
+</template>

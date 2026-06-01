@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Duration_Hours__c</fullName>
+    <description>The total duration of the service visit in hours.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Enter the time spent on-site in hours (e.g., 1.5 for 1 hour 30 minutes). This is used for time tracking and billing purposes.</inlineHelpText>
+    <label>Duration (Hours)</label>
+    <precision>5</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

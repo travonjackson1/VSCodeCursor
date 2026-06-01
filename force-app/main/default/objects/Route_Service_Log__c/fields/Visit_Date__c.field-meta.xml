@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Visit_Date__c</fullName>
+    <description>The date and time when the customer site visit occurred.</description>
+    <inlineHelpText>Record the exact date and time of the service visit. This is used for scheduling analysis and service history tracking.</inlineHelpText>
+    <label>Visit Date</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

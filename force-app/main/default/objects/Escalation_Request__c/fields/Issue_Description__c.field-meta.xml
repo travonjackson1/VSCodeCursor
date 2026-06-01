@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Issue_Description__c</fullName>
+    <description>Detailed description of the escalation issue</description>
+    <inlineHelpText>Provide a detailed description of the issue, including any relevant context or background information</inlineHelpText>
+    <label>Issue Description</label>
+    <length>32000</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>5</visibleLines>
+</CustomField>
