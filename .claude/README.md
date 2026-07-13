@@ -37,12 +37,35 @@ The full `forcedotcom/sf-skills` set is installed. To keep the repo lean and rep
   **gitignored** — they're regenerated from the lock file, and are also available globally
   in `~/.claude/skills/` so they work across all your projects automatically.
 
-### Sync skills into a project
+### Syncing skills (the `npx skills` CLI)
 
-Skills already resolve globally from `~/.claude/skills/`. To materialize/refresh the
-project-local copies from the lock file, use the Salesforce skills tooling that manages
-`skills-lock.json` (the same tool that created it). Committing `skills-lock.json` lets any
-teammate reproduce the exact same skill set.
+`skills-lock.json` is managed by the [Agent Skills CLI](https://agentskills.io/)
+(`npx skills`) — the same standard `forcedotcom/sf-skills` uses. The lock file is the
+**source of truth**; the CLI regenerates the skill folders from it (like
+`package-lock.json` + `npm ci`).
+
+```bash
+# Restore skills exactly as pinned in skills-lock.json
+# (new machine / fresh clone / CI) -- this is "the sync"
+npx skills experimental_install
+
+# List installed skills
+npx skills list
+
+# Update to latest upstream versions (rewrites skills-lock.json -- commit it after)
+npx skills update
+
+# Add / reinstall the full Salesforce skill set from scratch
+npx skills add forcedotcom/sf-skills --all
+
+# Install globally (user-level) so every project inherits them
+npx skills add forcedotcom/sf-skills --all --global
+```
+
+**Typical flow:** skills are installed globally (`~/.claude/skills/`), so they work across
+all projects without per-project syncing. Run `experimental_install` when someone clones a
+repo and needs the exact pinned set; run `update` + commit `skills-lock.json` to move to
+newer skills.
 
 ## Reusing this setup in new projects
 

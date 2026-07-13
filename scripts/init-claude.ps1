@@ -166,5 +166,6 @@ if (($toAppend | Where-Object { $_ -ne "" }).Count -gt 0) {
 Write-Host ""
 Write-Host "Done. Next steps:" -ForegroundColor Cyan
 Write-Host "  1. Fill in CLAUDE.md with this project's specifics."
-Write-Host "  2. Skills resolve globally from ~/.claude/skills/. Commit skills-lock.json if this project pins skills."
+Write-Host "  2. Skills: 'npx skills add forcedotcom/sf-skills --all --global' (once), then"
+Write-Host "     'npx skills experimental_install' to restore a repo's pinned skills-lock.json."
 Write-Host "  3. git add CLAUDE.md .claude && git commit -m 'Add .claude agent control center'"
