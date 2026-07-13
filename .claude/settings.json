@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npm ci)",
+      "Bash(npm install)",
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git add *)",
+      "Bash(sf org list*)",
+      "Bash(sf project retrieve *)",
+      "Bash(sf apex run test *)",
+      "Bash(sf apex get *)",
+      "Bash(sf data query *)",
+      "Bash(sf --version)",
+      "Read(force-app/**)",
+      "Read(manifest/**)",
+      "Read(config/**)",
+      "Read(scripts/**)"
+    ],
+    "ask": [
+      "Bash(sf project deploy *)",
+      "Bash(sf project delete *)",
+      "Bash(sf org delete *)",
+      "Bash(sf data delete *)",
+      "Bash(git push *)",
+      "Bash(git commit *)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(**/.sf/**)",
+      "Read(**/.sfdx/**)",
+      "Bash(sf org logout *)",
+      "Bash(rm -rf *)"
+    ]
+  }
+}

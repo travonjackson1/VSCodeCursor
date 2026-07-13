@@ -47,6 +47,19 @@ $RECYCLE.BIN/
 # Separate project (tracked in its own repo)
 taylormade-analytics/
 
-# Agent/editor session history
-.claude/
+# --- Claude Code / agent config ---
+# Commit the .claude/ structure (CLAUDE.md, settings.json, commands/, rules/, agents/)
+# so the whole team shares the same guardrails. Only exclude personal + machine-generated files.
+
+# Personal overrides (never committed)
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Synced Salesforce skills are restored from skills-lock.json (the source of truth),
+# so we keep the bulk skill folders out of git to stay lean & reproducible.
+.claude/skills/
+.agents/
+agent/
+
+# Editor/agent session history
 .claude-code-history/

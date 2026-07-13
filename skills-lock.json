@@ -1,0 +1,1037 @@
+{
+  "version": 1,
+  "skills": {
+    "activating-datacloud": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/activating-datacloud/SKILL.md",
+      "computedHash": "9747a68bfa96635bfc8e93e1ed8f1e18c999bcc4947e3f8d4c43af34a2a811ce"
+    },
+    "agentforce-architecture-analyze": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/agentforce-architecture-analyze/SKILL.md",
+      "computedHash": "18cd00c9cbb2257866f06b427ea5522ca03820ed90c7308d18c516ac658a943a"
+    },
+    "agentforce-d360-analyze": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/agentforce-d360-analyze/SKILL.md",
+      "computedHash": "28cf9a1a3f22bd0d22ddada934f85bad895fa9509449bc5cc54713757d8f291e"
+    },
+    "agentforce-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/agentforce-generate/SKILL.md",
+      "computedHash": "366d9c9141e11075269f7f4cd2128654ee6683ff0d0055cca8efbe7f47773f99"
+    },
+    "agentforce-observe": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/agentforce-observe/SKILL.md",
+      "computedHash": "a5a9d269b6f7be6a83ed0dbd6373874b0852ebc285f92ae576ab12707ca44821"
+    },
+    "agentforce-test": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/agentforce-test/SKILL.md",
+      "computedHash": "56234b7ce675d285a2c38259a274822fad50c7347d3cf22d7702b066775054c4"
+    },
+    "analyzing-omnistudio-dependencies": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/analyzing-omnistudio-dependencies/SKILL.md",
+      "computedHash": "9284fb1f96ec4c8d93c6111bf7b31716fc2bf33cd3f434e0b18e19d947f70524"
+    },
+    "analyzing-test-failures": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/analyzing-test-failures/SKILL.md",
+      "computedHash": "3bb9baf234912423c70cb04cf591942e5e0e0bc21869ce4fb106bc2192934b42"
+    },
+    "applying-cms-brand": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/applying-cms-brand/SKILL.md",
+      "computedHash": "47136d6b080ed8ede809feed6b42b6a074c89c81334ba06a0da09a8bd74457ae"
+    },
+    "applying-slds": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/applying-slds/SKILL.md",
+      "computedHash": "f9e189c343131f69ca97f7f65acb72cb382ef72b7025e088eca9da84991e8a7b"
+    },
+    "automation-flow-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/automation-flow-generate/SKILL.md",
+      "computedHash": "1bb54f55f7fd17ea92c2fb1c469dc1146f76103063ab1f769bdce0caa1d23edf"
+    },
+    "building-mobile-apps": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/building-mobile-apps/SKILL.md",
+      "computedHash": "eeaf0c6734963dd51944d0bd8e1ee2747f427a5f83f65a8400d4e2b2dabec5ba"
+    },
+    "building-omnistudio-callable-apex": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/building-omnistudio-callable-apex/SKILL.md",
+      "computedHash": "22f87a79dd4ffe593ff00eaa4f9ec5608bfdfdd0138e6f141c58ea7dc626a9fa"
+    },
+    "building-omnistudio-datamapper": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/building-omnistudio-datamapper/SKILL.md",
+      "computedHash": "4cfb0c7a71e84daf6f3eccc0c758b6ded6c5e189e5f29b924bcbdc47435469bc"
+    },
+    "building-omnistudio-flexcard": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/building-omnistudio-flexcard/SKILL.md",
+      "computedHash": "254008502aa43df1ec95b8bc2ee79ee438b01ae8ba500cc120c65f38820373a4"
+    },
+    "building-omnistudio-integration-procedure": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/building-omnistudio-integration-procedure/SKILL.md",
+      "computedHash": "7b442d35b5c0249daed371b6c1571bd0b00f731d35c0a565274689c6431b8263"
+    },
+    "building-omnistudio-omniscript": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/building-omnistudio-omniscript/SKILL.md",
+      "computedHash": "34ce8159703b7ab16ec3e2d310c78da6fa5ec4e23da6d9489b99d5dd89320fdd"
+    },
+    "building-sf-integrations": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/building-sf-integrations/SKILL.md",
+      "computedHash": "8e23362f0f9599348e907fc42bd3cbcc5dd2185ec00f3ba173130f38cfd05cc9"
+    },
+    "building-ui-bundle-app": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/building-ui-bundle-app/SKILL.md",
+      "computedHash": "fb34ddc836505cb2bfb43bbf23a701129089af3cf3bcfbd0730e0637c41d1980"
+    },
+    "building-ui-bundle-frontend": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/building-ui-bundle-frontend/SKILL.md",
+      "computedHash": "5831fa4e72277687386f7f7f76163ae993b8816a29c94c0776e6a6b1e9e5aecb"
+    },
+    "checking-devops-prerequisites": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/checking-devops-prerequisites/SKILL.md",
+      "computedHash": "51e9ab440cdbc6fa6850a27745e29ad330ce7461e3a3dda88b42dbb268332416"
+    },
+    "commerce-b2b-open-code-components-integrate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/commerce-b2b-open-code-components-integrate/SKILL.md",
+      "computedHash": "9f027d43510ae4e2267c02743594c837d96b72b10ddc1a4bae6402ea998b6a80"
+    },
+    "commerce-b2b-open-code-components-replace": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/commerce-b2b-open-code-components-replace/SKILL.md",
+      "computedHash": "f7a2bb870024ec0fd1101bce53ce512510403314b9e04c4fa57328c53aa41783"
+    },
+    "commerce-b2b-store-create": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/commerce-b2b-store-create/SKILL.md",
+      "computedHash": "9f8837d400fa8405c31d16fdf176cf50602d80b6e6b807d72f175c019d0b3f5e"
+    },
+    "configuring-code-analyzer": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/configuring-code-analyzer/SKILL.md",
+      "computedHash": "c426bc6fddc8df2b6e46f05c5575ec18063216cb8f2f8a95965071c9770314f5"
+    },
+    "configuring-connected-apps": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/configuring-connected-apps/SKILL.md",
+      "computedHash": "88e0b6e41fdf2849bcb55d136b4617c8d961998c08f8c7aff663fb17fbcffa22"
+    },
+    "configuring-quality-gate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/configuring-quality-gate/SKILL.md",
+      "computedHash": "f0c4977e5aab206e4d2b718efd1e7fae32881b62cd70a4609786963fc24bd522"
+    },
+    "configuring-test-provider": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/configuring-test-provider/SKILL.md",
+      "computedHash": "365326724341d9678a95f358ac3a3beda18c285eb9344bfd610f43fb7231eb4a"
+    },
+    "connecting-datacloud": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/connecting-datacloud/SKILL.md",
+      "computedHash": "5a0a411cc21777db9520ce965a4702446d7569caa4cb60f412d5bc6c5efcd368"
+    },
+    "creating-b2b-commerce-store": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/creating-b2b-commerce-store/SKILL.md",
+      "computedHash": "a513e0a3473638d6ca3bf2b5ab25932a2cb10c9e29959bc27104daab966d2add"
+    },
+    "creating-fix-work-item": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/creating-fix-work-item/SKILL.md",
+      "computedHash": "6ee110a281a79e7cb22afabf318e10d3a1a84467f90a5b22384b5e02bb392ac1"
+    },
+    "data360-activate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/data360-activate/SKILL.md",
+      "computedHash": "7b3d68b7cbac11a0fa33b7f94536d50e2d1d754cc6b0ac1cde784fe5c115d6c8"
+    },
+    "data360-code-extension-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/data360-code-extension-generate/SKILL.md",
+      "computedHash": "fabde638c84a254262c21ed3492242ae1f5506611a113ca2c2daa00f1bb6fd16"
+    },
+    "data360-connect": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/data360-connect/SKILL.md",
+      "computedHash": "e1da09f25cbd0b30466f9472a38694e2fd8040871369554345e1a4111c56c7e3"
+    },
+    "data360-harmonize": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/data360-harmonize/SKILL.md",
+      "computedHash": "b186772969d2609e4767243e88ce77d543893b923cc26b28f58ce673354760bb"
+    },
+    "data360-orchestrate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/data360-orchestrate/SKILL.md",
+      "computedHash": "8b28090d49c16dd07b4169f897052c79d18870fdfa997a2b0afce4f27d5b0da2"
+    },
+    "data360-prepare": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/data360-prepare/SKILL.md",
+      "computedHash": "fa67ac8fc5745367fc7c5a9a869b3163b351282decd7128adb56a3ebc3da9698"
+    },
+    "data360-query": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/data360-query/SKILL.md",
+      "computedHash": "c5c1b82432f0a34983ac961b0d863aece5711f8a3041c836cd1c258431ff5572"
+    },
+    "data360-schema-get": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/data360-schema-get/SKILL.md",
+      "computedHash": "36fcab79983cb20632ddb9e5153ca150358dd5d9651072260b7c1c3ab6fece3d"
+    },
+    "data360-segment": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/data360-segment/SKILL.md",
+      "computedHash": "623e5dff0776f2eba919419f8f84b7be9aaa6bd0a8604a9f6c311f8b4f749205"
+    },
+    "debugging-apex-logs": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/debugging-apex-logs/SKILL.md",
+      "computedHash": "4aa13ab2961a27fe505a3a7f956e25d27d7d47f0d408a6e6528313e6b021ee4c"
+    },
+    "deploying-metadata": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/deploying-metadata/SKILL.md",
+      "computedHash": "43ff14d13fc06e87f3e9ab36c7f384626045e2ce29d380afa541f79b8f2b338d"
+    },
+    "deploying-omnistudio-datapacks": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/deploying-omnistudio-datapacks/SKILL.md",
+      "computedHash": "3d543934376e2a6b578dcb9097f565a96ba761f91910453980d7379ab6fa16d9"
+    },
+    "deploying-ui-bundle": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/deploying-ui-bundle/SKILL.md",
+      "computedHash": "5e6a90be47069f761bee34c9902bd71846b5863971ab3cdf2c58ccfcecc24873"
+    },
+    "design-systems-slds-apply": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/design-systems-slds-apply/SKILL.md",
+      "computedHash": "e1009b0bdf170478126a76886b9dee2bb37672d46e9903ddd7ad4cde2661f36f"
+    },
+    "design-systems-slds-validate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/design-systems-slds-validate/SKILL.md",
+      "computedHash": "b81401e9eaa39504e029c322bb39882c3e0a93af1ef9366d8fefe964885823a2"
+    },
+    "design-systems-slds2-migrate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/design-systems-slds2-migrate/SKILL.md",
+      "computedHash": "da09458c1a2652b1d346e2bfe1449a69331b83ef1e7bb476b3cdc429c928cd08"
+    },
+    "developing-agentforce": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/developing-agentforce/SKILL.md",
+      "computedHash": "9f30eceefc39ee66a3bc1c6050748c6793c8486748329e73856c11b3aefa003c"
+    },
+    "developing-datacloud-code-extension": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/developing-datacloud-code-extension/SKILL.md",
+      "computedHash": "469765982e1e2a04b6336748788efee84e837e1447c36738176a617b2820b374"
+    },
+    "dx-app-analytics-query": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dx-app-analytics-query/SKILL.md",
+      "computedHash": "a031f6178dba7c672cf014b799871e8ad80efdbf416044d4f845365442a339cb"
+    },
+    "dx-app-analytics-use": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dx-app-analytics-use/SKILL.md",
+      "computedHash": "b8db0fbccdee414cfa4ee0b9cb1b6b7fcd65840d65e073e8ded3f7639f6ed3b3"
+    },
+    "dx-code-analyzer-configure": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dx-code-analyzer-configure/SKILL.md",
+      "computedHash": "b5308ff782672e60912f916c8273af9286afc8505006c366efd6b5100ddb220b"
+    },
+    "dx-code-analyzer-run": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dx-code-analyzer-run/SKILL.md",
+      "computedHash": "97c45e01e0bb0f02f9a7bff31652af72fb1dabcc3beb1cb42076c3def79abb0d"
+    },
+    "dx-devops-test-failures-analyze": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dx-devops-test-failures-analyze/SKILL.md",
+      "computedHash": "698a61ddd323bdd4c8c5f8638986b8b4a37b9daa32447ca5eede45d19afe5f84"
+    },
+    "dx-devops-test-pipeline-configure": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dx-devops-test-pipeline-configure/SKILL.md",
+      "computedHash": "0faa8d088c3406ffcaec7ea4e9b8fbee2595cd33a933c859a77ea050dcbe7873"
+    },
+    "dx-devops-test-suite-assignments-configure": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dx-devops-test-suite-assignments-configure/SKILL.md",
+      "computedHash": "0d2b20c92a4bd2f318ce31515b3bc72ee7100c6eb68c4c7f1f2046e32182fe44"
+    },
+    "dx-devops-test-suite-run": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dx-devops-test-suite-run/SKILL.md",
+      "computedHash": "b2bb3accca9d1e9f90ed0cc3a2e9dc17c954d1858faecf1d4a95f7e256b3fef8"
+    },
+    "dx-org-manage": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dx-org-manage/SKILL.md",
+      "computedHash": "a9d02c7d8a8879c2f396c7a03c215eaa225639cd64d32395741a3e9c2f238e2f"
+    },
+    "dx-org-permission-set-assign": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dx-org-permission-set-assign/SKILL.md",
+      "computedHash": "94cd8c2061ff3f55d650c73c23368b15ad8870b8db7b6446416bfcb79fd44075"
+    },
+    "dx-org-switch": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dx-org-switch/SKILL.md",
+      "computedHash": "33294c290015752f7fe400d85af024b1b2d3f35b4732999ced5fa382b0ec360a"
+    },
+    "experience-cms-brand-apply": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/experience-cms-brand-apply/SKILL.md",
+      "computedHash": "0e0ff8db2a25dbc7eb160d984ab3f8d57aee207e9a8b53e3fd580dccb400a7c3"
+    },
+    "experience-content-media-search": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/experience-content-media-search/SKILL.md",
+      "computedHash": "fdd14fdbc74be8ab1438537a45f6e579a32056f8770e14fba8abf4142e5ba0b8"
+    },
+    "experience-lwc-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/experience-lwc-generate/SKILL.md",
+      "computedHash": "814c33b8dc1c8d3b971c3ee3ed5fd364ffe822cc8e05bd57626b82e18e7dcaff"
+    },
+    "experience-ui-bundle-agentforce-client-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/experience-ui-bundle-agentforce-client-generate/SKILL.md",
+      "computedHash": "0b041ae00d81ceaa1eb155e0c1a2aa7cccc9c2059aa5a77406d0a699b01d327e"
+    },
+    "experience-ui-bundle-app-coordinate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/experience-ui-bundle-app-coordinate/SKILL.md",
+      "computedHash": "43e6d0433be790fe27503bc2bf0d3629d0a9a3e4e2fa5108ef0da302ca8f467c"
+    },
+    "experience-ui-bundle-custom-app-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/experience-ui-bundle-custom-app-generate/SKILL.md",
+      "computedHash": "dfbd7c8b1543000ce915e08a97fb6479e476d980d51a697591cea681dd469dec"
+    },
+    "experience-ui-bundle-deploy": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/experience-ui-bundle-deploy/SKILL.md",
+      "computedHash": "c376726b2b0da366fe5ef0393cfea367270cab6a7a07c39ff0fdae2082e32f53"
+    },
+    "experience-ui-bundle-features-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/experience-ui-bundle-features-generate/SKILL.md",
+      "computedHash": "3e66bae2cc43d0f07e2910d0767f165443b70ea98bc988214ed4ab60d556323e"
+    },
+    "experience-ui-bundle-file-upload-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/experience-ui-bundle-file-upload-generate/SKILL.md",
+      "computedHash": "1e445ed478ad4e5cbeadacd0fb18b3138c1d2a004b0c3483446b9df874d252c3"
+    },
+    "experience-ui-bundle-frontend-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/experience-ui-bundle-frontend-generate/SKILL.md",
+      "computedHash": "853d4c270cb782a0e2e3728f2821f744ec156f5537d63e902f43ccd4ebea073e"
+    },
+    "experience-ui-bundle-metadata-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/experience-ui-bundle-metadata-generate/SKILL.md",
+      "computedHash": "dff1853e428cb818e92390ba03df1b0c468b50f58d1799d9514dd8491f413f07"
+    },
+    "experience-ui-bundle-salesforce-data-access": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/experience-ui-bundle-salesforce-data-access/SKILL.md",
+      "computedHash": "606d1d61679226679f6ec018f257852dedc81967f67a97b62000c18fa7e9fa01"
+    },
+    "experience-ui-bundle-site-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/experience-ui-bundle-site-generate/SKILL.md",
+      "computedHash": "ccf697e20e3ebfc32fe026fee4e448eb650b7bd50744c21eaf3233a45edd69aa"
+    },
+    "external-diagram-mermaid-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/external-diagram-mermaid-generate/SKILL.md",
+      "computedHash": "6ee94ba79b0627a6c2f3b5fa0de9964f42fed8e66dbc203b182fcc7e5f494ab3"
+    },
+    "external-diagram-visual-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/external-diagram-visual-generate/SKILL.md",
+      "computedHash": "d86caee3b839d698a86868a683089b245cf246b90ba407305c3cd04fe6293c8c"
+    },
+    "fetching-salesforce-docs": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/fetching-salesforce-docs/SKILL.md",
+      "computedHash": "e4b9adf75724b01e26a72665787a698b294b0808bace6d3ccdf46cea0d0edaf1"
+    },
+    "generating-apex": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-apex/SKILL.md",
+      "computedHash": "41af8a3211cd8c3417d185318d2e87f74da9cf7c7679b237df3ba0609a077c16"
+    },
+    "generating-apex-test": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-apex-test/SKILL.md",
+      "computedHash": "c131ea63de3fdb9c8dbe02db6cb8bcb6e6d1578fead10bf2313eaefaa7c26a91"
+    },
+    "generating-custom-application": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-custom-application/SKILL.md",
+      "computedHash": "e32ab01915ff35b34e931a160d072e54feab903278c4ab08d1e686189f2855cd"
+    },
+    "generating-custom-field": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-custom-field/SKILL.md",
+      "computedHash": "cec762ab91bbc7a41c5796bc4284cd157ada1e8b682c845328624e9f906bf819"
+    },
+    "generating-custom-lightning-type": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-custom-lightning-type/SKILL.md",
+      "computedHash": "6bb23e988014d825b73f394d9adb68d80dc05cfba159cdc5484634d5482f23d0"
+    },
+    "generating-custom-object": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-custom-object/SKILL.md",
+      "computedHash": "9a97eb4a7f268de7468099e3f689635ee446cf76e408c25acd5f0b7ff4a454af"
+    },
+    "generating-custom-tab": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-custom-tab/SKILL.md",
+      "computedHash": "cc4bce0e05264fa23b5f3ac0647ba94d1265502aa4ac660a612f94626f5c6f02"
+    },
+    "generating-flexipage": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-flexipage/SKILL.md",
+      "computedHash": "4bb10ad7b4f2b61c91bc8343d70013f617de8ba7738f237e67d6b44f8069ed6b"
+    },
+    "generating-flow": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-flow/SKILL.md",
+      "computedHash": "2a75675d73c73a569084eb04d6c97979c4c391536424668824d4dcfe9a4f94ee"
+    },
+    "generating-lightning-app": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-lightning-app/SKILL.md",
+      "computedHash": "8db918f33c0ba1304b3035e478bf865fd5e5174c485587aca8f7af7f04496a02"
+    },
+    "generating-list-view": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-list-view/SKILL.md",
+      "computedHash": "1081140e95ec2dd18b5eeb9a91b431960f9b0a4b68604825c9ecb2a7f5c3bb82"
+    },
+    "generating-lwc-components": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-lwc-components/SKILL.md",
+      "computedHash": "af164e447c3cb8e3a4cc402f21fffc544b741579c16c28fbb14701a3eb3551de"
+    },
+    "generating-mermaid-diagrams": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-mermaid-diagrams/SKILL.md",
+      "computedHash": "e332b6b2217b6bbb76a72427d0ddcbd174e495bb28f0f6fda770ef6bf5db5a14"
+    },
+    "generating-permission-set": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-permission-set/SKILL.md",
+      "computedHash": "ecb109989b7a1eb48a6bcf63d133241f8874db9a76075fd4dabbdb0bd22258fa"
+    },
+    "generating-ui-bundle-custom-app": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-ui-bundle-custom-app/SKILL.md",
+      "computedHash": "686d56b55738b6474ebd99bd6879b69fd0340db22fe42dec2e1042773bf510ee"
+    },
+    "generating-ui-bundle-features": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-ui-bundle-features/SKILL.md",
+      "computedHash": "8d85b27de72e4c1a9612a4284beaf4760aa4eb2e6107557032883d603a15eefe"
+    },
+    "generating-ui-bundle-metadata": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-ui-bundle-metadata/SKILL.md",
+      "computedHash": "28e73eeb556f732bb0ecacc1c23bbbeb05a9dc5b82a790cb606ab9bae42ed4fc"
+    },
+    "generating-ui-bundle-site": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-ui-bundle-site/SKILL.md",
+      "computedHash": "46149b14a6a0dd998d0a7d34d60b84ad164791e2c42aea92addb84a5db8a6fd1"
+    },
+    "generating-validation-rule": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-validation-rule/SKILL.md",
+      "computedHash": "feea5e5c255429d32fece8496e3719698777b370c4bad165f09502252b9410ac"
+    },
+    "generating-visual-diagrams": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generating-visual-diagrams/SKILL.md",
+      "computedHash": "123226c671c0cacc5e3e0ef0c686231c170facd520a5d8d027eff24e31851d48"
+    },
+    "getting-datacloud-schema": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/getting-datacloud-schema/SKILL.md",
+      "computedHash": "08c62b1907d22ac71f93f77bfbfb258489a702d11c19ed1afcdd2a2f253a3c1e"
+    },
+    "getting-metadata-api-context": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/getting-metadata-api-context/SKILL.md",
+      "computedHash": "edeef978547fc9ffdebaf20fd4e2665d977ee03b412cd87eb3874182b9be5cf1"
+    },
+    "handling-sf-data": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/handling-sf-data/SKILL.md",
+      "computedHash": "2e80e3ce42debf2ed7e6f40b9263b647a770a86f082fad9814bc9a68f1d10fc1"
+    },
+    "harmonizing-datacloud": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/harmonizing-datacloud/SKILL.md",
+      "computedHash": "ce01155d363e5f74fdb227b35b30cc92854b28329e0d7d911fdf39ac8c6f8a0b"
+    },
+    "implementing-ui-bundle-agentforce-conversation-client": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/implementing-ui-bundle-agentforce-conversation-client/SKILL.md",
+      "computedHash": "a21bbccf18472e6db6c5d3458ad1becce3f69368c0b71a40f9412c3e80cd75e7"
+    },
+    "implementing-ui-bundle-file-upload": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/implementing-ui-bundle-file-upload/SKILL.md",
+      "computedHash": "76f9112f44aa4dae20c7181a27da4089211da150253622b491762144dc86c05b"
+    },
+    "integrating-b2b-commerce-open-code-components": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/integrating-b2b-commerce-open-code-components/SKILL.md",
+      "computedHash": "83dcb1cfa3abbacbb9ed4cbb3034452cd76978ad73bf8bec16999f17d4bf2f51"
+    },
+    "integration-connectivity-connected-app-configure": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/integration-connectivity-connected-app-configure/SKILL.md",
+      "computedHash": "779570e9b3e189d80f9b6a3a0068ad103e71c80e43a8f6e110d97adf888a7cb2"
+    },
+    "integration-connectivity-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/integration-connectivity-generate/SKILL.md",
+      "computedHash": "b23cbb3dd01923a5ab88ad45d193210beb470866dff0b426d9929555b6377a35"
+    },
+    "integration-eventing-cdc-configure": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/integration-eventing-cdc-configure/SKILL.md",
+      "computedHash": "ca6913f5be47080616831bed7888dd96f05c42711b60f961e4729ee0297f8711"
+    },
+    "integration-eventing-subscription-configure": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/integration-eventing-subscription-configure/SKILL.md",
+      "computedHash": "fb837b80fcf47e6db851ca866d40951f0d7cb246ba1c1f04a8de1e8022d35c35"
+    },
+    "investigating-agentforce-architecture": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/investigating-agentforce-architecture/SKILL.md",
+      "computedHash": "e1d6a7443f258c0c7e41495e37ef73f442fd7870faf4d35b377dd4c579f39658"
+    },
+    "investigating-agentforce-d360": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/investigating-agentforce-d360/SKILL.md",
+      "computedHash": "b0ff8474bc61a64c4763b54fc2da4ff623874b77a3bda3390153be10ffba59c6"
+    },
+    "managing-cdc-enablement": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/managing-cdc-enablement/SKILL.md",
+      "computedHash": "2c079f121be13c9000fed8cec8bbcc0a91859da7918a3b0cc27d17f5c5dbd886"
+    },
+    "managing-managed-event-subscription": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/managing-managed-event-subscription/SKILL.md",
+      "computedHash": "705097b4384f5aab928470e00d4b933a47bba5a9b4a70a21be41921f42f9a4c4"
+    },
+    "managing-suite-assignments": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/managing-suite-assignments/SKILL.md",
+      "computedHash": "43edc0925aff41fee6bb8041309f8eb4ea1839ccbc925e8189d85cdfd9f982f0"
+    },
+    "mobile-apps-create": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/mobile-apps-create/SKILL.md",
+      "computedHash": "a0da21aacb3be0ccd63e557d9bc7955954704642942bda99b4dafb64a134e7d3"
+    },
+    "mobile-platform-native-capabilities-integrate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/mobile-platform-native-capabilities-integrate/SKILL.md",
+      "computedHash": "a78b1ef01df8addf83ab77a314490df528e6469e9c022147afd7ddffb7cc797e"
+    },
+    "mobile-platform-offline-validate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/mobile-platform-offline-validate/SKILL.md",
+      "computedHash": "d4b7d02375b0abbc4289c3566f92a2849ddc8205c108d267c39d763043be9163"
+    },
+    "modeling-omnistudio-epc-catalog": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/modeling-omnistudio-epc-catalog/SKILL.md",
+      "computedHash": "48703b1472ce2af50315f1a69aa0e9b4d99e05c9fda6c7ee2abcf0f55030a9e8"
+    },
+    "observing-agentforce": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/observing-agentforce/SKILL.md",
+      "computedHash": "5381f85903638bf50ac56e164298c39f4ff847fa5c5c1d0f22d22096408433ac"
+    },
+    "omnistudio-callable-apex-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/omnistudio-callable-apex-generate/SKILL.md",
+      "computedHash": "2feb90bf0c43bdeb3d782dc432c62fb90949b5388f4cf8eac8204b9682238cc6"
+    },
+    "omnistudio-datamapper-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/omnistudio-datamapper-generate/SKILL.md",
+      "computedHash": "3826ea0171cebd24e7cf6f109a34426d006599a7ece5d4a666c41716d5b431bb"
+    },
+    "omnistudio-datapacks-deploy": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/omnistudio-datapacks-deploy/SKILL.md",
+      "computedHash": "86c7b6d5b3f7b4cb66ced47000c1c13fa2311228da5ad1cf5c5ae916923d31ff"
+    },
+    "omnistudio-dependencies-analyze": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/omnistudio-dependencies-analyze/SKILL.md",
+      "computedHash": "59085cb74cb07e54bdab69eac98b30fbc9f0b75d39dba3a68a3451696819b1db"
+    },
+    "omnistudio-epc-catalog-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/omnistudio-epc-catalog-generate/SKILL.md",
+      "computedHash": "399ca4cacbe9a96060b9b03754c1c9bcb60bd769bf77b41263374b1e25a23685"
+    },
+    "omnistudio-flexcard-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/omnistudio-flexcard-generate/SKILL.md",
+      "computedHash": "7a026b9ab38156f8d9941b6ef683bf4f1d8b68369d8beae42fa991acc5f7f9ba"
+    },
+    "omnistudio-integration-procedure-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/omnistudio-integration-procedure-generate/SKILL.md",
+      "computedHash": "601159a65c31abfa6c7aa891162ba3759502d036f8634a8a0fbb6375f420d819"
+    },
+    "omnistudio-omniscript-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/omnistudio-omniscript-generate/SKILL.md",
+      "computedHash": "8633af1c33dde6bf22dc3659eb635f2ae462d120806b3c5637871dbf72c8aae2"
+    },
+    "orchestrating-datacloud": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/orchestrating-datacloud/SKILL.md",
+      "computedHash": "411b87777f242e48c65a0ef6e5ac06f40f18fb50c19ecf24a62ca58f4faf37f2"
+    },
+    "platform-agentexchange-partner-offers-configure": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-agentexchange-partner-offers-configure/SKILL.md",
+      "computedHash": "7ff6a07a5d0466d92053bffd287ae4b6d97720654e4c7dd7bf9f5ea9461b841a"
+    },
+    "platform-agentexchange-partner-offers-enable": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-agentexchange-partner-offers-enable/SKILL.md",
+      "computedHash": "78be6d6e8bedb78b393a2889c4f9e5ffc0aaa0ecfc8104bc82c85f525a4ae4f9"
+    },
+    "platform-agentsetup-categories-fetch": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-agentsetup-categories-fetch/SKILL.md",
+      "computedHash": "4cf504d642f050fa65af59a6152c81280de93feeac4badaa352dd372c85c7922"
+    },
+    "platform-apex-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-apex-generate/SKILL.md",
+      "computedHash": "93a267a1046fc7612d8d5bf17fb3c0abbfc5764a35d3edd7974cd8eeee220ed8"
+    },
+    "platform-apex-logs-debug": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-apex-logs-debug/SKILL.md",
+      "computedHash": "06c63528756e7ddd76449e34ee3e63fe2fa1417f64dabed886c734a1e3b80a66"
+    },
+    "platform-apex-test-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-apex-test-generate/SKILL.md",
+      "computedHash": "a71f17dc33295188b95c8720fa1949f4b98ab8ee03e7b417743ffeaa110a4b36"
+    },
+    "platform-apex-test-run": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-apex-test-run/SKILL.md",
+      "computedHash": "054b15d87441eea12e8666507c70fe62236d3a122e44635cfb4bd77e054cb782"
+    },
+    "platform-custom-application-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-custom-application-generate/SKILL.md",
+      "computedHash": "7cfc302373c9c6ad45a4ec88c9163347faf358e95d10ad44d8b817d53134140a"
+    },
+    "platform-custom-field-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-custom-field-generate/SKILL.md",
+      "computedHash": "7ab95723f09358aa8ab4df0fa11bc38726c96df6b28545d149babb7b386a6fcf"
+    },
+    "platform-custom-lightning-type-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-custom-lightning-type-generate/SKILL.md",
+      "computedHash": "046ea024526e1e2350d2aca5be886336fd1918c16e198250a7ca537684effcfb"
+    },
+    "platform-custom-object-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-custom-object-generate/SKILL.md",
+      "computedHash": "3f31dcf7376d13078c826eedc12a93f44d42e9db300f916ad4e5e5c6e697475a"
+    },
+    "platform-custom-tab-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-custom-tab-generate/SKILL.md",
+      "computedHash": "af04a8402b25c96df6e063d99236245acf536132b727e34f546ab3a24641cb8e"
+    },
+    "platform-data-manage": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-data-manage/SKILL.md",
+      "computedHash": "d6393ae2ec744e48d7f72b821bd04d15c43b94b2a191febc67a721a89fb6ff5e"
+    },
+    "platform-docs-get": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-docs-get/SKILL.md",
+      "computedHash": "dc7a426227ea44d043e28e734101ad575240804fd9f531ef0a3fe0f668ae700d"
+    },
+    "platform-flexipage-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-flexipage-generate/SKILL.md",
+      "computedHash": "bdc64292f01767e9a5554297f4f9faa534a4255749ccccf23c165e90e73da725"
+    },
+    "platform-lightning-app-coordinate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-lightning-app-coordinate/SKILL.md",
+      "computedHash": "5ee4f01bf6ae924afc09bd18256f391f54175876894a29fb0081784a51395ce8"
+    },
+    "platform-list-view-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-list-view-generate/SKILL.md",
+      "computedHash": "17c7e6de083df0d54a2d6cfff24d27aa70629f09f53659151d445b0ff2cad050"
+    },
+    "platform-metadata-api-context-get": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-metadata-api-context-get/SKILL.md",
+      "computedHash": "9deb3a0387a3ebafb786832e8a46149427b7fc6b9061da6e7fbc5920f544d073"
+    },
+    "platform-metadata-deploy": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-metadata-deploy/SKILL.md",
+      "computedHash": "a009aee895ae32c806c1fab10c9f9bbfde042c04191f1b5d93d8d587db098823"
+    },
+    "platform-metadata-retrieve": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-metadata-retrieve/SKILL.md",
+      "computedHash": "8c604f2763ec76b3aa158a54fd74ba00a7fd54e686b1f858b14c5d1ed055b4dc"
+    },
+    "platform-permission-set-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-permission-set-generate/SKILL.md",
+      "computedHash": "8ccef049a58483544beb658239a6ba201f1a5605f2f3e5d33ed9d71b17b3251a"
+    },
+    "platform-sharing-rules-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-sharing-rules-generate/SKILL.md",
+      "computedHash": "9c51f6994f8fb38eee9c45af41c616ac8e652ebe93b8ff04ab5cba24afb2e932"
+    },
+    "platform-soql-query": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-soql-query/SKILL.md",
+      "computedHash": "67603ec8bfa150a73497813ad8e0d9f2921cdefbbb5630738058feffcc13b58b"
+    },
+    "platform-tracing-agentforce-configure": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-tracing-agentforce-configure/SKILL.md",
+      "computedHash": "bf1e20cad7cc5076c8d7723c1cba146821af0ca6728322ff8f112b0404a5bd48"
+    },
+    "platform-tracing-configure": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-tracing-configure/SKILL.md",
+      "computedHash": "51ff42975fadc9c6b3a0885d140923e9e72bcc43e786ae90cdf05b7109eb1fca"
+    },
+    "platform-trust-archive-manage": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-trust-archive-manage/SKILL.md",
+      "computedHash": "b0d813624910e63ec19d2b4fed484996de61e1018f7ce4fd237f3e06b8f0ec0c"
+    },
+    "platform-validation-rule-generate": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/platform-validation-rule-generate/SKILL.md",
+      "computedHash": "42d34206bcac2afa912210bcc8617c89875b8435b6a743bed96c0f01b879e014"
+    },
+    "polling-test-results": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/polling-test-results/SKILL.md",
+      "computedHash": "63b05bbb0744338a2cb1c6646de4fc55aad98d1a9e308c53c62ef08fcb4af821"
+    },
+    "preparing-datacloud": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/preparing-datacloud/SKILL.md",
+      "computedHash": "2d46f77d0d4ea147809b1c4dce8031a73cb8f2c4ecc93fccb231e3248fc18fc5"
+    },
+    "querying-soql": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/querying-soql/SKILL.md",
+      "computedHash": "dd028c6fee524428b77dd76971d98767f85689f0e0d027cdb17ab6685bcfdbe4"
+    },
+    "recommending-devops-tests": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/recommending-devops-tests/SKILL.md",
+      "computedHash": "1bdf16acc0c5a907afe139703846c1fe5c9abc0ee8f32ea5c98c628a07c26e36"
+    },
+    "retrieving-datacloud": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/retrieving-datacloud/SKILL.md",
+      "computedHash": "47764366f75ae0c41408ca1e2127574ef536c54c432c30b47ae1013bb0cee759"
+    },
+    "reviewing-lwc-mobile-offline": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/reviewing-lwc-mobile-offline/SKILL.md",
+      "computedHash": "65c1254e5077597916c7ff430a8bc48bd6d5d2d3ee135da4bb43edcc3006a1b6"
+    },
+    "running-apex-tests": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/running-apex-tests/SKILL.md",
+      "computedHash": "fb94d4f10b5c79649726c62fbb16b99e8ec365d408938318795669b168e190e1"
+    },
+    "running-code-analyzer": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/running-code-analyzer/SKILL.md",
+      "computedHash": "06ac42f88b2b064c5243cd16cc748407723d63dc401853ab953322a06f12e1cc"
+    },
+    "running-devops-test-suite": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/running-devops-test-suite/SKILL.md",
+      "computedHash": "598680ecb4a072c5bf8603f7481e6f8ab951d4a841093f165c5a75238c6f02a1"
+    },
+    "searching-media": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/searching-media/SKILL.md",
+      "computedHash": "b2fc325cfa194b5c23eb03a9386d3770c43a29b7c2320abbd62fcb404e665314"
+    },
+    "segmenting-datacloud": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/segmenting-datacloud/SKILL.md",
+      "computedHash": "f4dba6e9e71802a117438c42509ce9b4936df444ca7822a296dcdb7723e5c3a3"
+    },
+    "switching-org": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/switching-org/SKILL.md",
+      "computedHash": "338202ecdc0b493296c666e72db6c525c5559b546a688660f174757ddc9b56f8"
+    },
+    "syncing-test-providers": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/syncing-test-providers/SKILL.md",
+      "computedHash": "0a8a45dfdd05a13812719f0e0d64dc1c39852748006153febc7c6f8d2031f54b"
+    },
+    "testing-agentforce": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/testing-agentforce/SKILL.md",
+      "computedHash": "4301249a5daf2312a7103367857b18e6c82350204c767142d2a8c11d0c382233"
+    },
+    "uplifting-components-to-slds2": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/uplifting-components-to-slds2/SKILL.md",
+      "computedHash": "ac08021f9cfcf7bc33899a268a5935774a9ab608b2f6f1b41d65549dd5ca4321"
+    },
+    "using-mobile-native-capabilities": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/using-mobile-native-capabilities/SKILL.md",
+      "computedHash": "4df7a69bf0506293661b9bb2fc37cbe6e04c7144fc23a22d214d9e8d185c10c8"
+    },
+    "using-salesforce-archive": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/using-salesforce-archive/SKILL.md",
+      "computedHash": "4cb377f73ddb24a7e073cf4eace5f4ecc234fcedcf03744ef425802e16f367b4"
+    },
+    "using-ui-bundle-salesforce-data": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/using-ui-bundle-salesforce-data/SKILL.md",
+      "computedHash": "fa428b37ff4673ce80f4f87dfa8eae060abad3aad682a6380e71504505c49e22"
+    },
+    "validating-slds": {
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github",
+      "skillPath": "skills/validating-slds/SKILL.md",
+      "computedHash": "b5a907958fe2181d7533a683110bd191d4f923dae1b21241d8c3a5d83859aed8"
+    }
+  }
+}
